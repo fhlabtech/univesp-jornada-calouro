@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infográfico Interativo | A Jornada do Calouro Univesp</title>
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===================================================================
+         CABEÇALHO INFOGRÁFICO
+         =================================================================== -->
+    <header class="header-infografico">
+        <div class="container-header">
+            <div class="selo-institucional">
+                <i data-lucide="compass" class="icone-giro"></i>
+                <span>Engenharia de Produção | Univesp</span>
+            </div>
+            <h1>A Jornada do Arquiteto da Eficiência</h1>
+            <p class="subtitulo-info">Mapa Mental Interativo & Guia Rápido de Sobrevivência Acadêmica</p>
+        </div>
+    </header>
+
+    <!-- ===================================================================
+         MÓDULO CENTRAL: O MAPA MENTAL DINÂMICO (MIND MAP EXPLOSIVO)
+         =================================================================== -->
+    <section id="mind-map-section" class="container-infografico">
+        <div class="titulo-bloco-central">
+            <i data-lucide="git-merge"></i>
+            <h2>Explore o Mapa Mental do Curso</h2>
+            <p>Clique nos ramos principais para desdobrar a estrutura e descobrir como tudo se conecta na prática.</p>
+        </div>
+
+
+
+        <!-- Nó Raiz do Mapa -->
+        <div class="mindmap-container">
+            <div class="no-raiz">
+                <button id="btnExplodirMapa" class="btn-raiz-pulse">
+                    <i data-lucide="cpu"></i>
+                    <span>Vida Acadêmica na Univesp</span>
+                    <small>(Clique para Expandir / Recolher Todo o Mapa)</small>
+                </button>
+            </div>
+
+            <!-- Níveis do Mapa (Ramos) -->
+            <div class="ramos-grid">
+
+                <!-- RAMO 1 -->
+                <div class="ramo-card" data-ramo="1">
+                    <button class="ramo-trigger">
+                        <div class="trigger-top">
+                            <i data-lucide="building-2"></i>
+                            <span>Estrutura Institucional & Acesso</span>
+                        </div>
+                        <i data-lucide="plus-circle" class="icone-acao"></i>
+                    </button>
+                    <div class="ramo-conteudo">
+                        <div class="ramo-item">
+                            <strong>Universidade Pública:</strong> Instituição 100% gratuita e de excelência acadêmica.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Polo Presencial:</strong> Suporte de informática/internet e local obrigatório das
+                            provas presenciais.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>AVA (Ambiente Virtual):</strong> O coração do curso (videoaulas, roteiros, fóruns e
+                            entregas).
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RAMO 2 -->
+                <div class="ramo-card" data-ramo="2">
+                    <button class="ramo-trigger">
+                        <div class="trigger-top">
+                            <i data-lucide="message-square"></i>
+                            <span>Suporte & Canais de Comunicação</span>
+                        </div>
+                        <i data-lucide="plus-circle" class="icone-acao"></i>
+                    </button>
+                    <div class="ramo-conteudo">
+                        <div class="ramo-item">
+                            <strong>Fóruns no AVA:</strong> Espaço interativo para debates pedagógicos com a turma.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Fale com o Tutor:</strong> Canal oficial para tirar dúvidas de conteúdo e notas.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>⏱️ Regra das 48h Úteis:</strong> Prazo máximo regimental para resposta do tutor à
+                            distância.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Divisão de Papéis:</strong> <em>Tutor:</em> dúvidas acadêmicas | <em>Orientador de
+                                Polo:</em> problemas administrativos.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RAMO 3 -->
+                <div class="ramo-card" data-ramo="3">
+                    <button class="ramo-trigger">
+                        <div class="trigger-top">
+                            <i data-lucide="settings"></i>
+                            <span>Engenharia & Identidade do Curso</span>
+                        </div>
+                        <i data-lucide="plus-circle" class="icone-acao"></i>
+                    </button>
+                    <div class="ramo-conteudo">
+                        <div class="ramo-item">
+                            <strong>Eixo de Gestão:</strong> Ciclo inicial integrado a outros cursos de Negócios para
+                            visão estratégica.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Arquiteto da Eficiência:</strong> Perfil voltado a unir pessoas e máquinas para
+                            otimizar processos.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Super Competências:</strong> Resolução de problemas, trabalho em equipe e visão
+                            sistêmica da empresa.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RAMO 4 -->
+                <div class="ramo-card" data-ramo="4">
+                    <button class="ramo-trigger">
+                        <div class="trigger-top">
+                            <i data-lucide="pie-chart"></i>
+                            <span>Processo de Aprendizagem & Notas</span>
+                        </div>
+                        <i data-lucide="plus-circle" class="icone-acao"></i>
+                    </button>
+                    <div class="ramo-conteudo">
+                        <div class="ramo-item">
+                            <strong>Ritmo Bimestral:</strong> Disciplinas com 2 meses de duração divididas em 7 ou 8
+                            módulos semanais.
+                        </div>
+                        <div class="ramo-item destaque-azul">
+                            <strong>📊 A Matemática da Nota:</strong> 40% Atividades Online no AVA + 60% Prova
+                            Presencial no Polo.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Materiais Didáticos:</strong> <em>Material-Base:</em> conteúdo obrigatório (cai na
+                            prova) | <em>Material de Apoio:</em> extra.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RAMO 5 -->
+                <div class="ramo-card" data-ramo="5">
+                    <button class="ramo-trigger">
+                        <div class="trigger-top">
+                            <i data-lucide="alert-triangle"></i>
+                            <span>Desafios Práticos & Regra de Ouro</span>
+                        </div>
+                        <i data-lucide="plus-circle" class="icone-acao"></i>
+                    </button>
+                    <div class="ramo-conteudo">
+                        <div class="ramo-item">
+                            <strong>Projeto Integrador (PI):</strong> Prática semestral em grupo para resolver problemas
+                            reais de empresas/sociedade.
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Trilha Estruturante:</strong> Disciplinas semestrais que formam a espinha dorsal da
+                            engenharia.
+                        </div>
+                        <div class="ramo-item destaque-perigo">
+                            <strong>🚨 Regra de Ouro (Reprovação):</strong> Reprovar na Trilha Estruturante obriga
+                            refazer a série inteira! Limite de 3 DPs ativas.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RAMO 6 -->
+                <div class="ramo-card" data-ramo="6">
+                    <button class="ramo-trigger">
+                        <div class="trigger-top">
+                            <i data-lucide="award"></i>
+                            <span>Linha de Chegada (Formatura)</span>
+                        </div>
+                        <i data-lucide="plus-circle" class="icone-acao"></i>
+                    </button>
+                    <div class="ramo-conteudo">
+                        <div class="ramo-item">
+                            <strong>Requisitos Finais:</strong> Conclusão de 100% dos créditos (disciplinas, projetos e
+                            horas complementares).
+                        </div>
+                        <div class="ramo-item">
+                            <strong>Documentação & ENADE:</strong> Regularidade de documentos e comparecimento
+                            obrigatório ao ENADE.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         INFOGRÁFICO VISUAL DOS BLOCOS (COESO E DIRETO)
+         =================================================================== -->
+    <section class="container-infografico secao-blocos">
+        <div class="titulo-bloco-central">
+            <i data-lucide="layers"></i>
+            <h2>Síntese Visual do Curso (Infográfico de Bolso)</h2>
+            <p>Os 6 pilares fundamentais ilustrados para consulta rápida.</p>
+        </div>
+
+        <div class="grid-infografico">
+            <!-- Card 1 -->
+            <article class="card-info">
+                <div class="card-img-box">
+                    <img src="assets/img/bloco1.png" alt="Infraestrutura">
+                </div>
+                <h3>1. Infraestrutura</h3>
+                <p>O AVA é sua sala de aula diária; o Polo é o seu ponto de apoio e local de provas presenciais.</p>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card-info">
+                <div class="card-img-box">
+                    <img src="assets/img/bloco2.png" alt="Comunicação">
+                </div>
+                <h3>2. Comunicação</h3>
+                <p>Tutor no AVA responde dúvidas da matéria em até 48h úteis. Problemas de matrícula? Fale com o Polo.
+                </p>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card-info">
+                <div class="card-img-box">
+                    <img src="assets/img/bloco3.png" alt="Identidade">
+                </div>
+                <h3>3. Engenharia</h3>
+                <p>Início no Eixo de Gestão para formar o "Arquiteto da Eficiência", unindo pessoas, dados e máquinas.
+                </p>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="card-info">
+                <div class="card-img-box">
+                    <img src="assets/img/bloco4.png" alt="Avaliação">
+                </div>
+                <h3>4. Avaliação (40/60)</h3>
+                <p>Disciplinas bimestrais em 7 a 8 módulos. 40% da nota vem das atividades no AVA e 60% da prova no
+                    polo.</p>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="card-info">
+                <div class="card-img-box">
+                    <img src="assets/img/bloco5.png" alt="Desafios">
+                </div>
+                <h3>5. Regra de Ouro</h3>
+                <p>Reprovar na Trilha Estruturante faz você refazer a série toda! Atenção máxima ao Projeto Integrador.
+                </p>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="card-info">
+                <div class="card-img-box">
+                    <img src="assets/img/bloco6.png" alt="Formatura">
+                </div>
+                <h3>6. Formatura</h3>
+                <p>Conclusão do currículo, entrega de todos os documentos e regularidade obrigatória no ENADE.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===================================================================
+         RODAPÉ DO TRABALHO: IDENTIFICAÇÃO OFICIAL DO GRUPO
+         =================================================================== -->
+    <footer id="identificacao-trabalho" class="footer-trabalho">
+        <div class="container-trabalho">
+            <div class="cabecalho-grupo">
+                <i data-lucide="users"></i>
+                <div>
+                    <h4>Identificação do Grupo</h4>
+                    <span class="codigo-grupo">COM170-EP-DRP04-2026S2-T002-G13</span>
+                    <!-- ADICIONE SEU LINK AQUI ABAIXO: -->
+                    <div class="link-projeto-footer">
+                        <i data-lucide="link"></i>
+                        <span>Acesso ao Projeto Online:
+                            <strong>https://seu-usuario.github.io/seu-link-aqui</strong></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tabela-integrantes">
+                <div class="integrante-col">
+                    <span class="label">Integrante 1</span>
+                    <strong class="nome">RAFHAEL DA SILVA MELO</strong>
+                    <span class="curso">Engenharia de Produção</span>
+                </div>
+                <div class="integrante-col">
+                    <span class="label">Integrante 2</span>
+                    <strong class="nome">TATIANA IGNES APARECIDA GAZATTO</strong>
+                    <span class="curso">Engenharia de Produção</span>
+                </div>
+                <div class="integrante-col">
+                    <span class="label">Integrante 3</span>
+                    <strong class="nome">FERNANDO SFALCIN SILVA</strong>
+                    <span class="curso">Engenharia de Produção</span>
+                </div>
+                <div class="integrante-col">
+                    <span class="label">Integrante 4</span>
+                    <strong class="nome">CAIQUE SANTOS ALMEIDA</strong>
+                    <span class="curso">Engenharia de Produção</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================
+         BARRA DE CONTROLE FIXA NO RODAPÉ (WEB ONLY)
+         =================================================================== -->
+    <div class="barra-botoes-fixa">
+        <div class="botoes-container">
+            <!-- 1. Esquerda: Roadmap -->
+            <a href="roadmap.html" class="btn-barra btn-secundario">
+                <i data-lucide="map"></i> Roadmap
+            </a>
+
+            <!-- 2. Centro: Barra de Progresso Compacta -->
+            <div class="container-progresso-barra">
+                <span class="label-progresso">Jornada: <strong id="contadorProgresso">0</strong>/6</span>
+                <div class="barra-fundo-mini">
+                    <div id="barraProgresso" class="barra-preenchimento"></div>
+                </div>
+            </div>
+
+            <!-- 3. Direita: PDF -->
+            <button id="btnExtrairPDF" class="btn-barra btn-destaque-pdf">
+                <i data-lucide="printer"></i> PDF (Vertical)
+            </button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

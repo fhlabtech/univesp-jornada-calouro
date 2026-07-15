@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap Visual do Projeto | Grupo G13</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="body-roadmap">
+
+    <div class="container-roadmap">
+        <header class="header-roadmap">
+            <h1>Roadmap e Arquitetura do Projeto</h1>
+            <p>Memória técnica, processos e etapas de desenvolvimento do sistema de apoio ao calouro.</p>
+            <div class="selo-grupo-road">COM170-EP-DRP04-2026S2-T002-G13</div>
+        </header>
+
+        <div class="timeline-roadmap">
+            <!-- FASE 1 -->
+            <div class="timeline-step">
+                <div class="step-icon"><i data-lucide="database"></i></div>
+                <div class="step-content">
+                    <h3>Fase 1: Curadoria e Engenharia de Informação</h3>
+                    <p>O processo iniciou-se com a análise crítica de referenciais acadêmicos. Utilizamos o <strong>NotebookLM</strong> para realizar a síntese inteligente de documentos complexos da Univesp, consolidando 18 pontos críticos do regimento. O foco foi a <em>Engenharia de Processos</em>: triar o que é essencial, remover redundâncias e estruturar a base de dados que alimentaria o mapa mental.</p>
+                </div>
+            </div>
+
+            <!-- FASE 2 -->
+            <div class="timeline-step">
+                <div class="step-icon"><i data-lucide="layout"></i></div>
+                <div class="step-content">
+                    <h3>Fase 2: Arquitetura de UI/UX e Estrutura Web</h3>
+                    <p>Desenvolvimento da fundação técnica utilizando HTML5 semântico. A arquitetura foi desenhada para ser modular, permitindo a expansão de conteúdos de forma fluida. Com o apoio do <strong>Google Gemini</strong>, refinamos o código para garantir uma interface de alta responsividade, aplicando conceitos de <em>UX (User Experience)</em> para reduzir a sobrecarga cognitiva do calouro durante a navegação.</p>
+                </div>
+            </div>
+
+            <!-- FASE 3 -->
+            <div class="timeline-step">
+                <div class="step-icon"><i data-lucide="palette"></i></div>
+                <div class="step-content">
+                    <h3>Fase 3: Identidade Visual e Estúdio de Assets</h3>
+                    <p>Criação de um sistema de comunicação visual unificado. Produzimos 6 ícones exclusivos em <em>flat design</em> com padronização cromática, facilitando a identificação imediata dos pilares do curso. A implementação de animações CSS de "pulsação" e expansão (*acordeão*) foi crucial para transformar uma simples página de FAQ em uma experiência interativa e imersiva.</p>
+                </div>
+            </div>
+
+            <!-- FASE 4 -->
+            <div class="timeline-step">
+                <div class="step-icon"><i data-lucide="printer"></i></div>
+                <div class="step-content">
+                    <h3>Fase 4: Motor de Exportação Inteligente (PDF)</h3>
+                    <p>O diferencial técnico: o desenvolvimento de um motor de renderização sob demanda. O script automatiza a expansão de todos os nós do mapa mental para o formato A4 (Vertical) no momento da impressão, garantindo a integridade dos dados, a formatação profissional e a inclusão automática da identificação do grupo (G13) no rodapé do documento oficial.</p>
+                </div>
+            </div>
+
+            <!-- FASE 5 -->
+            <div class="timeline-step step-final">
+                <div class="step-icon"><i data-lucide="github"></i></div>
+                <div class="step-content">
+                    <h3>Fase 5: Validação, Deploy e Portfólio</h3>
+                    <p>Nesta etapa final, o foco foi a modularização do código para garantir estabilidade e portabilidade. O projeto foi estruturado seguindo boas práticas de controle de versão (Git), com deploy otimizado para <strong>GitHub Pages</strong>, tornando-o um portfólio acadêmico funcional, acessível e pronto para ser utilizado como ferramenta de apoio permanente durante a graduação.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BARRA INFERIOR UNIFICADA -->
+    <div class="barra-botoes-fixa">
+        <div class="botoes-container">
+            <!-- Esquerda: Home -->
+            <a href="index.html" class="btn-barra btn-secundario">
+                <i data-lucide="home"></i> Home
+            </a>
+
+            <!-- Centro: Identificação do Grupo -->
+            <div class="container-progresso-barra">
+                <span class="label-progresso" style="font-size: 0.7rem;">COM170-EP-DRP04-2026S2-T002-G13</span>
+            </div>
+
+            <!-- Direita: GitHub -->
+            <a href="#" class="btn-barra btn-destaque-pdf">
+                <i data-lucide="github"></i> GitHub
+            </a>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,494 @@
+# Roadmap Geral do Projeto
+## Guia Interativo & PDF do Calouro - UNIVESP
+
+---
+
+# Visão Geral
+
+O projeto será desenvolvido como uma aplicação web interativa capaz de gerar automaticamente um guia personalizado em PDF para impressão.
+
+O objetivo é oferecer uma experiência moderna para o calouro durante a navegação, mantendo ao mesmo tempo um documento formal e organizado para consulta futura.
+
+Arquitetura Geral
+
+1. Página Web Interativa
+   - Navegação dinâmica
+   - Conteúdo expansível
+   - Personalização com nome do aluno
+   - Animações leves
+
+2. Motor de Conversão para PDF
+   - Expande automaticamente todo o conteúdo
+   - Remove animações
+   - Ajusta layout para impressão
+   - Gera PDF limpo em formato A4
+
+3. Repositório GitHub
+   - Código organizado
+   - Documentação
+   - README completo
+   - Projeto acadêmico
+
+---
+
+# Fase 1 — Estrutura da Página
+
+A página será organizada em cinco grandes seções horizontais.
+
+## 1. Cabeçalho de Personalização
+
+Objetivo
+
+Dar boas-vindas ao aluno e permitir que personalize seu guia.
+
+Conteúdo
+
+• Logo
+• Título
+• Campo:
+
+Digite seu nome para personalizar seu guia
+
+---
+
+## 2. Hero Section
+
+Objetivo
+
+Apresentar rapidamente o projeto.
+
+Conteúdo
+
+Título principal
+
+Jornada do Calouro UNIVESP
+Engenharia de Produção
+
+Texto explicativo
+
+"Explore cada área do curso, descubra informações importantes e gere seu guia personalizado em PDF."
+
+---
+
+## 3. Mapa Mental Interativo
+
+Será o destaque principal da página.
+
+Funcionará como uma exploração visual da estrutura do curso.
+
+---
+
+## 4. Blocos de Conhecimento
+
+Os conteúdos estarão organizados em seis cards.
+
+Cada card conterá:
+
+• título
+• ícone
+• perguntas
+• respostas
+• elementos expansíveis
+
+---
+
+## 5. Rodapé
+
+Contém o botão principal.
+
+Botão
+
+Gerar Meu Guia em PDF
+
+Também exibirá:
+
+• créditos
+• nome do autor
+• curso
+• polo
+• link do GitHub
+
+---
+
+# Fase 2 — Mapa Mental Interativo
+
+Objetivo
+
+Transformar o aprendizado em uma experiência visual.
+
+Estrutura
+
+Centro do mapa
+
+Vida Acadêmica na UNIVESP
+
+Ramificações
+
+• Engenharia de Produção
+• Processo de Aprendizagem
+• Avaliações
+• Suporte
+• Comunicação
+
+Cada ramo começa fechado.
+
+Ao clicar na seta:
+
+• o ramo é expandido
+• novos tópicos aparecem
+• uma pequena explicação é exibida
+
+Exemplo
+
+Avaliação
+
+↓
+
+40% AVA
+60% Prova
+
+---
+
+# Gamificação
+
+Adicionar um indicador de progresso.
+
+Exemplo
+
+Você explorou
+2 de 5 áreas
+
+ou
+
+80% concluído
+
+O progresso incentiva o aluno a explorar todo o conteúdo antes de gerar o PDF.
+
+---
+
+# Fase 3 — Organização dos Blocos
+
+Cada bloco terá identidade visual própria.
+
+------------------------------------------------------------
+
+Bloco 1
+
+Tema
+
+Onde estou?
+
+Cor
+
+Azul
+
+Ícone
+
+Universidade / AVA
+
+------------------------------------------------------------
+
+Bloco 2
+
+Tema
+
+Como interajo?
+
+Cor
+
+Verde
+
+Ícone
+
+Chat
+Relógio
+
+------------------------------------------------------------
+
+Bloco 3
+
+Tema
+
+O que vou estudar?
+
+Cor
+
+Laranja
+
+Ícone
+
+Engrenagens
+
+------------------------------------------------------------
+
+Bloco 4
+
+Tema
+
+Como sou avaliado?
+
+Cor
+
+Amarelo
+
+Ícone
+
+Balança
+Calendário
+
+------------------------------------------------------------
+
+Bloco 5
+
+Tema
+
+Desafios e Trilhas
+
+Cor
+
+Vermelho
+
+Ícone
+
+Escudo
+
+------------------------------------------------------------
+
+Bloco 6
+
+Tema
+
+Linha de Chegada
+
+Cor
+
+Dourado
+
+Ícone
+
+Capelo
+Diploma
+
+------------------------------------------------------------
+
+# Fase 4 — Imagens e Animações
+
+## Imagens
+
+Serão produzidas imagens padronizadas para o projeto.
+
+Itens
+
+• Ícones exclusivos dos seis blocos
+• Imagem central do mapa mental
+• Elementos gráficos personalizados
+
+Todo o material seguirá um mesmo estilo visual.
+
+---
+
+## Animações CSS
+
+### Pulsação
+
+As setas do mapa terão um leve brilho indicando que são clicáveis.
+
+---
+
+### Expansão
+
+Os conteúdos abrirão utilizando efeito acordeão.
+
+Transição suave.
+
+---
+
+### Hover
+
+Ao passar o mouse sobre cards importantes:
+
+• aumento de sombra
+• destaque visual
+• sensação de profundidade
+
+---
+
+# Fase 5 — Geração Inteligente do PDF
+
+Este será o principal diferencial do projeto.
+
+Fluxo
+
+1.
+
+O aluno digita seu nome.
+
+Exemplo
+
+Carlos Eduardo
+
+↓
+
+2.
+
+Clica em
+
+Gerar Meu Guia em PDF
+
+↓
+
+3.
+
+O sistema executa automaticamente:
+
+✓ abre todos os cards
+
+✓ expande completamente o mapa mental
+
+✓ remove animações
+
+✓ remove sombras
+
+✓ reorganiza o layout
+
+✓ troca o cabeçalho
+
+Novo título
+
+Guia do Calouro UNIVESP
+
+Aluno(a):
+
+Carlos Eduardo
+
+↓
+
+4.
+
+Abre a impressão nativa do navegador
+
+↓
+
+5.
+
+PDF pronto em formato A4
+
+Características
+
+• limpo
+• profissional
+• sem elementos ocultos
+• sem cortes de cards
+• pronto para impressão
+
+---
+
+# Fase 6 — Organização do Projeto
+
+Estrutura sugerida
+
+/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+├── css/
+│
+├── js/
+│
+└── docs/
+
+---
+
+# README.md
+
+O README apresentará:
+
+• objetivo do projeto
+
+• contexto acadêmico
+
+• tecnologias utilizadas
+
+• funcionamento
+
+• organização dos arquivos
+
+• como executar
+
+• como gerar o PDF
+
+• prints da aplicação
+
+• link para o GitHub Pages
+
+---
+
+# Objetivo Acadêmico
+
+Desenvolver uma aplicação web interativa que auxilie o calouro da UNIVESP a compreender rapidamente o funcionamento do curso de Engenharia de Produção.
+
+Além da navegação dinâmica, o sistema gera automaticamente um guia personalizado em PDF, reunindo todas as informações exploradas durante a interação.
+
+O projeto aplica conceitos de:
+
+• Engenharia de Produção
+
+• Organização da Informação
+
+• Engenharia de Processos
+
+• UX (Experiência do Usuário)
+
+• UI (Interface)
+
+• HTML
+
+• CSS
+
+• JavaScript
+
+• Responsividade
+
+• Impressão Web
+
+• Git
+
+• GitHub
+
+---
+
+# Próximos Passos
+
+□ Refinar todos os textos do FAQ
+
+□ Criar os seis blocos de conteúdo
+
+□ Desenvolver o mapa mental interativo
+
+□ Produzir os ícones personalizados
+
+□ Implementar animações CSS
+
+□ Implementar sistema de progresso
+
+□ Implementar geração inteligente do PDF
+
+□ Organizar estrutura do GitHub
+
+□ Escrever README
+
+□ Publicar no GitHub Pages
+
+---
+
+# Resultado Esperado
+
+Uma aplicação moderna, intuitiva e interativa, capaz de orientar novos alunos da UNIVESP por meio de uma experiência visual agradável e, ao mesmo tempo, gerar automaticamente um guia personalizado em PDF com aparência profissional, servindo como apoio permanente durante toda a graduação.

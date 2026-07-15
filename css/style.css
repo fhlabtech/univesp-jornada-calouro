@@ -1,0 +1,816 @@
+/* ==========================================================================
+   1. CONFIGURAÇÃO GERAL E CORES INSTITUCIONAIS (ULTRA-COMPACTO WEB)
+   ========================================================================== */
+:root {
+    --univesp-navy: #00274c;
+    --univesp-blue: #00509d;
+    --univesp-cyan: #00a8cc;
+    --fundo-site: #f4f8fc;
+    --texto-cor: #2d3748;
+    --branco: #ffffff;
+    --alerta-red: #e53e3e;
+    --alerta-bg: #fff5f5;
+    --borda: #e2e8f0;
+    --sombra-card: 0 2px 6px rgba(0, 39, 76, 0.04);
+    --sombra-hover: 0 4px 12px rgba(0, 80, 157, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--fundo-site);
+    color: var(--texto-cor);
+    font-size: 0.88rem;
+    /* Fonte base encolhida para caber muito mais informação na tela */
+    line-height: 1.4;
+   
+}
+
+/* ==========================================================================
+   2. CABEÇALHO DO INFOGRÁFICO (ESTILO BARRA DE SISTEMA ENXUTA)
+   ========================================================================== */
+.header-infografico {
+    background: linear-gradient(135deg, var(--univesp-navy) 0%, var(--univesp-blue) 100%);
+    color: var(--branco);
+    padding: 1.2rem 1rem;
+    /* Bem mais baixinho! Antes era 2rem */
+    text-align: center;
+    border-bottom: 3px solid var(--univesp-cyan);
+}
+
+.selo-institucional {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 3px 10px;
+    border-radius: 15px;
+    margin-bottom: 0.4rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.icone-giro {
+    width: 14px;
+    height: 14px;
+    animation: rotacionar 15s linear infinite;
+}
+
+@keyframes rotacionar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.header-infografico h1 {
+    font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+    /* Título encolhido e profissional */
+    font-weight: 800;
+    margin-bottom: 0.2rem;
+}
+
+.subtitulo-info {
+    font-size: clamp(0.8rem, 1.2vw, 0.95rem);
+    opacity: 0.85;
+}
+
+/* ==========================================================================
+   3. O MAPA MENTAL DINÂMICO (ESPACIALMENTE OTIMIZADO)
+   ========================================================================== */
+.container-infografico {
+    max-width: 1100px;
+    margin: 1.2rem auto;
+    /* Seções bem mais próximas uma da outra */
+    padding: 0 1.2rem;
+}
+
+.titulo-bloco-central {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.titulo-bloco-central i {
+    width: 26px;
+    height: 26px;
+    color: var(--univesp-cyan);
+    margin-bottom: 0.2rem;
+}
+
+.titulo-bloco-central h2 {
+    font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+    color: var(--univesp-navy);
+}
+
+.titulo-bloco-central p {
+    font-size: 0.82rem;
+    color: #64748b;
+}
+
+.no-raiz {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.btn-raiz-pulse {
+    background: var(--univesp-navy);
+    color: var(--branco);
+    border: none;
+    padding: 0.6rem 1.4rem;
+    /* Botão central compacto */
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 0.92rem;
+    font-weight: bold;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    box-shadow: 0 3px 10px rgba(0, 39, 76, 0.15);
+    transition: all 0.2s ease;
+}
+
+.btn-raiz-pulse:hover {
+    background: var(--univesp-blue);
+    transform: translateY(-1px);
+}
+
+.btn-raiz-pulse small {
+    font-size: 0.7rem;
+    font-weight: normal;
+    opacity: 0.8;
+}
+
+.ramos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0.8rem;
+    /* Caixas bem coladinhas e organizadas */
+}
+
+.ramo-card {
+    background: var(--branco);
+    border-radius: 6px;
+    border: 1px solid var(--borda);
+    box-shadow: var(--sombra-card);
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.ramo-trigger {
+    width: 100%;
+    background: var(--branco);
+    border: none;
+    padding: 0.7rem 0.9rem;
+    /* Altura do clique mais fininha */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    text-align: left;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--univesp-blue);
+    transition: background 0.2s;
+}
+
+.ramo-trigger:hover {
+    background: #f8fbfe;
+}
+
+.trigger-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.trigger-top i {
+    width: 16px;
+    height: 16px;
+}
+
+.icone-acao {
+    width: 16px;
+    height: 16px;
+    color: var(--univesp-cyan);
+    transition: transform 0.3s ease;
+}
+
+.ramo-card.expandido {
+    border-color: var(--univesp-cyan);
+    box-shadow: var(--sombra-hover);
+}
+
+.ramo-card.expandido .icone-acao {
+    transform: rotate(45deg);
+    color: var(--alerta-red);
+}
+
+.ramo-conteudo {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0, 1, 0, 1);
+    background: #fafcfe;
+}
+
+.ramo-card.expandido .ramo-conteudo {
+    max-height: 800px;
+    padding: 0.6rem 0.9rem;
+    border-top: 1px solid var(--borda);
+    transition: max-height 0.4s ease-in-out;
+}
+
+.ramo-item {
+    padding: 0.4rem 0;
+    border-bottom: 1px dashed var(--borda);
+    font-size: 0.82rem;
+    /* Letra perfeita para leitura rápida na web */
+}
+
+.ramo-item:last-child {
+    border-bottom: none;
+}
+
+.destaque-alerta,
+.destaque-azul,
+.destaque-perigo {
+    padding: 4px 6px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 2px;
+}
+
+/* ==========================================================================
+   4. SÍNTESE VISUAL (GRID COMPACTO DE BOLSO)
+   ========================================================================== */
+.grid-infografico {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 0.8rem;
+}
+
+.card-info {
+    background: var(--branco);
+    border-radius: 8px;
+    border: 1px solid var(--borda);
+    padding: 1rem 0.8rem;
+    text-align: center;
+    box-shadow: var(--sombra-card);
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.card-info:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-hover);
+    border-color: var(--univesp-cyan);
+}
+
+.card-img-box {
+    height: 80px;
+    /* Imagem bem menorzinha e elegante */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.6rem;
+}
+
+.card-img-box img {
+    max-height: 70px;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.card-info:hover .card-img-box img {
+    transform: scale(1.06);
+}
+
+.card-info h3 {
+    color: var(--univesp-navy);
+    font-size: 0.95rem;
+    margin-bottom: 0.3rem;
+}
+
+.card-info p {
+    font-size: 0.8rem;
+    color: #4a5568;
+    line-height: 1.35;
+}
+
+.card-alerta-info {
+    border: 1px solid var(--borda);
+}
+
+/* ==========================================================================
+   5. RODAPÉ DO TRABALHO (IDENTIFICAÇÃO DO GRUPO G13 - COMPACTO)
+   ========================================================================== */
+.footer-trabalho {
+    background: var(--univesp-navy);
+    color: var(--branco);
+    padding: 1.8rem 1.2rem;
+    margin-top: 2rem;
+    border-top: 3px solid var(--univesp-cyan);
+}
+
+.container-trabalho {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cabecalho-grupo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding-bottom: 0.8rem;
+}
+
+.cabecalho-grupo i {
+    width: 28px;
+    height: 28px;
+    color: var(--univesp-cyan);
+}
+
+.cabecalho-grupo h4 {
+    font-size: 1rem;
+    margin-bottom: 2px;
+}
+
+.codigo-grupo {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.8rem;
+    color: #90cdf4;
+}
+
+.link-projeto-footer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+    font-size: 0.8rem;
+    color: #90cdf4;
+}
+
+.tabela-integrantes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.8rem;
+}
+
+.integrante-col {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0.6rem 0.8rem;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.integrante-col .label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--univesp-cyan);
+}
+
+.integrante-col .nome {
+    font-size: 0.82rem;
+    color: var(--branco);
+}
+
+.integrante-col .curso {
+    font-size: 0.75rem;
+    opacity: 0.6;
+}
+
+/* ==========================================================================
+   6. BARRA DE BOTÕES FIXA - ULTRA FININHA (ESTILO BARRA DE STATUS)
+   ========================================================================== *//* Painel de Controle Inferior (Dashboard) */
+.barra-botoes-fixa {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--univesp-navy);
+    border-top: 2px solid var(--univesp-cyan);
+    padding: 4px 2rem;
+    height: 42px; /* Altura ideal para comportar os 3 itens */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.botoes-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    justify-content: space-between; /* Espaçamento perfeito entre os 3 itens */
+    align-items: center;
+}
+
+/* Container do Progresso na Barra */
+.container-progresso-barra {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    justify-content: center;
+}
+
+.label-progresso {
+    font-size: 0.75rem;
+    color: var(--branco);
+    white-space: nowrap;
+}
+
+.barra-fundo-mini {
+    width: 150px; /* Largura fixa para ficar alinhado */
+    height: 6px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.barra-preenchimento {
+    height: 100%;
+    background: var(--univesp-cyan);
+    width: 0%;
+    transition: width 0.4s ease;
+}
+
+/* Botões da barra */
+.btn-barra {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    color: var(--branco);
+    text-decoration: none;
+}
+
+.btn-destaque-pdf { background: var(--univesp-cyan); color: var(--univesp-navy); }
+.btn-secundario { background: rgba(255,255,255,0.1); }
+
+/* ==========================================================================
+   7. ESTILOS DA PÁGINA ROADMAP (roadmap.html)
+   ========================================================================== */
+.body-roadmap {
+    padding-bottom: 3rem;
+    font-size: 0.95rem;
+}
+
+.container-roadmap {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.header-roadmap {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.btn-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--univesp-blue);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 1.2rem;
+}
+
+.header-roadmap h1 {
+    color: var(--univesp-navy);
+    font-size: 1.8rem;
+    margin-bottom: 0.3rem;
+}
+
+.selo-grupo-road {
+    display: inline-block;
+    background: var(--univesp-navy);
+    color: var(--univesp-cyan);
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.85rem;
+    margin-top: 0.8rem;
+}
+
+.timeline-roadmap {
+    position: relative;
+    border-left: 2px solid var(--univesp-cyan);
+    margin-left: 15px;
+    padding-left: 25px;
+}
+
+.timeline-step {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.step-icon {
+    position: absolute;
+    left: -40px;
+    top: 0;
+    width: 28px;
+    height: 28px;
+    background: var(--univesp-navy);
+    color: var(--branco);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--branco);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.step-icon i {
+    width: 14px;
+    height: 14px;
+}
+
+.step-content h3 {
+    color: var(--univesp-blue);
+    font-size: 1.05rem;
+    margin-bottom: 0.2rem;
+}
+
+.step-content p {
+    color: #4a5568;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.step-final .step-icon {
+    background: var(--univesp-cyan);
+    color: var(--univesp-navy);
+}
+
+/* ==========================================================================
+   8. O SEGREDO DO PDF VIBRANTE E COMPACTO (-20% de tamanho + Cores Reais)
+   ========================================================================== */
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    /* FORÇA A SÍNTESE VISUAL A IR PARA A SEGUNDA PÁGINA JUNTO COM OS CARDS */
+    .secao-blocos {
+        break-before: page !important;
+        page-break-before: always !important;
+        margin-top: 0 !important; /* Remove margem extra para o título ficar bem no topo da folha 2 */
+    }
+
+    /* GARANTE QUE O TÍTULO NÃO SEPARE DOS PRIMEIROS BLOCOS DE IMAGEM */
+    .secao-blocos .titulo-bloco-central {
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+    }
+
+    @page {
+        size: A4 portrait !important;
+        margin: 1cm !important;
+    }
+
+    html,
+    body {
+        background-color: var(--fundo-site) !important;
+        font-size: 10pt !important;
+        /* Mantido bem compacto no papel */
+        padding-bottom: 0 !important;
+    }
+
+    .barra-botoes-fixa,
+    .btn-raiz-pulse small,
+    .icone-acao {
+        display: none !important;
+    }
+
+    .header-infografico {
+        padding: 1.2rem 1rem !important;
+        margin-bottom: 1.2rem !important;
+        border-bottom: 3px solid var(--univesp-cyan) !important;
+    }
+
+    .header-infografico h1 {
+        font-size: 1.5rem !important;
+    }
+
+    .subtitulo-info {
+        font-size: 0.85rem !important;
+    }
+
+    .container-infografico {
+        margin: 1.2rem auto !important;
+        padding: 0 !important;
+    }
+
+    .titulo-bloco-central {
+        margin-bottom: 1rem !important;
+    }
+
+    .titulo-bloco-central h2 {
+        font-size: 1.2rem !important;
+    }
+
+    .no-raiz {
+        margin-bottom: 0.8rem !important;
+    }
+
+    .btn-raiz-pulse {
+        padding: 0.5rem 1.2rem !important;
+        font-size: 0.95rem !important;
+    }
+
+    .ramos-grid {
+        gap: 0.6rem !important;
+    }
+
+    .ramo-card {
+        page-break-inside: avoid !important;
+        margin-bottom: 0.5rem !important;
+        border: 1px solid var(--borda) !important;
+        box-shadow: none !important;
+    }
+
+    .ramo-trigger {
+        padding: 0.6rem 0.8rem !important;
+        font-size: 0.9rem !important;
+    }
+
+    .ramo-conteudo {
+        max-height: none !important;
+        padding: 0.6rem 0.8rem !important;
+        display: block !important;
+        background: #ffffff !important;
+    }
+
+    .ramo-item {
+        padding: 0.25rem 0 !important;
+        font-size: 0.82rem !important;
+    }
+
+    .grid-infografico {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 0.6rem !important;
+    }
+
+    .card-info {
+        page-break-inside: avoid !important;
+        padding: 0.6rem !important;
+        border: 1px solid var(--borda) !important;
+        background: #ffffff !important;
+    }
+
+    .card-img-box {
+        height: 70px !important;
+        margin-bottom: 0.4rem !important;
+    }
+
+    .card-img-box img {
+        max-height: 60px !important;
+    }
+
+    .card-info h3 {
+        font-size: 0.95rem !important;
+        margin-bottom: 0.2rem !important;
+    }
+
+    .card-info p {
+        font-size: 0.78rem !important;
+        line-height: 1.25 !important;
+    }
+
+    .footer-trabalho {
+        page-break-inside: avoid !important;
+        background: var(--univesp-navy) !important;
+        color: var(--branco) !important;
+        padding: 1.2rem 1rem !important;
+        margin-top: 1.2rem !important;
+        border-top: 3px solid var(--univesp-cyan) !important;
+    }
+
+    .cabecalho-grupo {
+        margin-bottom: 0.8rem !important;
+        padding-bottom: 0.5rem !important;
+    }
+
+    .cabecalho-grupo h4 {
+        font-size: 0.95rem !important;
+    }
+
+    .codigo-grupo {
+        font-size: 0.8rem !important;
+    }
+
+    .link-projeto-footer {
+        margin-top: 4px !important;
+        font-size: 0.75rem !important;
+        color: var(--univesp-cyan) !important;
+    }
+
+    .tabela-integrantes {
+        display: grid !important;
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 0.5rem !important;
+    }
+
+    .integrante-col {
+        padding: 0.5rem !important;
+        background: rgba(255, 255, 255, 0.08) !important;
+        border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    }
+
+    .integrante-col .label {
+        font-size: 0.6rem !important;
+    }
+
+    .integrante-col .nome {
+        font-size: 0.75rem !important;
+        line-height: 1.15 !important;
+    }
+
+    .integrante-col .curso {
+        display: none !important;
+    }
+}
+
+/* ==========================================================================
+   9. RODAPÉ FIXO (FINAL E DEFINITIVO - BEM ESTREITO)
+   ========================================================================== */
+.barra-botoes-fixa {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 39, 76, 0.98);
+    border-top: 1px solid var(--univesp-cyan);
+    padding: 2px 1rem; /* Ainda mais estreita: 2px de padding */
+    height: 32px;      /* Altura fixa bem reduzida */
+    box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.botoes-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn-barra {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px; /* Botões compactos */
+    border-radius: 2px;
+    font-weight: 500;
+    font-size: 0.75rem; /* Fonte pequena e discreta */
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    color: var(--branco);
+}
+
+.btn-secundario {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.btn-destaque-pdf {
+    background: var(--univesp-cyan);
+    color: var(--univesp-navy);
+}
+
+.btn-barra:hover {
+    filter: brightness(1.2);
+}
+
